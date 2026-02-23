@@ -2,6 +2,7 @@ import { createRouter, createWebHistory } from "vue-router"
 import { useAuthStore } from "@/lib/auth"
 
 import login from "@/views/auth/login.vue"
+import register from "@views/auth/register.vue"
 
 // pembeli
 const pembeliDashboard = () => import('../views/dashboard/dashboard.pembeli.vue')
@@ -18,6 +19,7 @@ export const router = createRouter({
   routes: [
     { path: '/', redirect: '/login' },
     { path: '/login', component: login },
+    { path: '/register', component: register },
 
     // Pembeli
     { 
